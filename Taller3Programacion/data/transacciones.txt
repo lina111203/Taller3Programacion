@@ -1,0 +1,20 @@
+1;1;Compra de insumos;120000.0
+2;1;Pago de servicio;85000.0
+3;2;Reparación de equipo;230000.0
+4;2;Compra de repuestos;125000.0
+5;3;Pago de factura;97000.0
+6;3;Compra en línea;142000.0
+7;4;Transferencia bancaria;300000.0
+8;4;Recarga celular;15000.0
+9;5;Compra de software;210000.0
+10;5;Pago de membresía;55000.0
+11;6;Suscripción mensual;60000.0
+12;6;Pago de hosting;135000.0
+13;7;Compra de curso online;180000.0
+14;7;Pago de licencia;95000.0
+15;8;Mantenimiento técnico;250000.0
+16;8;Pago de dominio web;68000.0
+17;9;Compra de accesorios;112000.0
+18;9;Pago de envío;23000.0
+19;10;Renovación anual;150000.0
+20;10;Pago adicional;75000.0

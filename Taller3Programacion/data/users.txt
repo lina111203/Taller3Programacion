@@ -1,0 +1,13 @@
+ana123;pass1;¿tu ciudad?;Tunja
+carlosg;1234;¿tu color favorito?;Azul
+maria22;clave22;¿tu mascota?;Luna
+juanp;contraseña;¿tu equipo?;SantaFe
+lauraX;passx;¿tu ciudad?;Bogotá
+felipeR;12345;¿tu cantante favorito?;Shakira
+dianaQ;dianapass;¿tu comida favorita?;Pizza
+jorgeM;jorge1;¿tu color favorito?;Verde
+nataliaC;nat123;¿tu ciudad?;Duitama
+andresZ;zeta22;¿tu película favorita?;Avatar
+admin;1234;¿ciudad?;Bogota
+lina;1234;¿ciudad?;mongui
+xiomy;1234;;sogamoso
